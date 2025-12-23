@@ -1,5 +1,8 @@
+const BASE = process.env.NEXT_PUBLIC_API_URL; // <-- your backend URL
+
+
 export async function getTestimonial() {
-  const res = await fetch("http://localhost:5000/api/testimonial", {
+  const res = await fetch(`${BASE}/api/testimonial`, {
     cache: "no-store",
   });
 

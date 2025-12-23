@@ -1,5 +1,8 @@
+const BASE = process.env.NEXT_PUBLIC_API_URL; // <-- your backend URL
+
+
 export async function getNavigation() {
-  const res = await fetch("http://localhost:5000/api/navigation", {
+  const res = await fetch(`${BASE}/api/navigation`, {
     cache: "no-store",
   });
 
